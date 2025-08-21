@@ -1,0 +1,11 @@
+2025-08-21 08:41:12,762 - data_preprocessing - DEBUG - Data Loaded Properly.
+2025-08-21 08:41:12,764 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-08-21 08:41:12,771 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-08-21 08:41:12,782 - data_preprocessing - DEBUG - Duplicate Removed
+2025-08-21 08:41:17,414 - data_preprocessing - DEBUG - Text Column Transformed.
+2025-08-21 08:41:17,415 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2025-08-21 08:41:17,416 - data_preprocessing - DEBUG - Target Column Encoded.
+2025-08-21 08:41:17,418 - data_preprocessing - DEBUG - Duplicate Removed
+2025-08-21 08:41:17,628 - data_preprocessing - DEBUG - Text Column Transformed.
+2025-08-21 08:41:17,629 - data_preprocessing - DEBUG - Data Transformed Correctly
+2025-08-21 08:41:17,682 - data_preprocessing - DEBUG - Processed Data is Saved: ./data/interim

@@ -1,0 +1,6 @@
+2025-08-21 08:41:20,793 - feature_engineering - DEBUG - Parameters from params.yaml loaded
+2025-08-21 08:41:20,810 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/train_processed.csv
+2025-08-21 08:41:20,817 - feature_engineering - DEBUG - Data loaded and NaNs filled from ./data/interim/test_processed.csv
+2025-08-21 08:41:20,874 - feature_engineering - DEBUG - TFIDF Vectors created for Train and Test Data
+2025-08-21 08:41:21,097 - feature_engineering - DEBUG - Data Saved:./data/processed/train_tfidf.csv
+2025-08-21 08:41:21,122 - feature_engineering - DEBUG - Data Saved:./data/processed/test_tfidf.csv
